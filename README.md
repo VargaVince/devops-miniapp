@@ -19,8 +19,8 @@ A `main` ágra történő push elindítja a GitHub Actions tesztjeit.
 A Render a GitHub-repository változásai alapján automatikusan deployol.
 
 ## Elérhetőségek
-- GitHub repository: [ide írd a repository címét]
-- Telepített alkalmazás: [ide írd a Render-címet]
+- GitHub repository: [https://github.com/VargaVince/devops-miniapp]
+- Telepített alkalmazás: [https://devops-miniapp.onrender.com/]
 
 ## Korlátozások
 Az elemek jelenleg memóriában tárolódnak, ezért az alkalmazás újraindításakor törlődnek.
