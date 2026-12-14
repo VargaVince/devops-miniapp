@@ -6,7 +6,7 @@ items = []
 @app.get("/")
 def home():
     return jsonify({
-        "app": "Bevásárlólista",
+        "app": "Bevásárlólista – CI/CD teszt",
         "hasznalat": {
             "elemek_listazasa": "GET /items",
             "elem_hozzaadasa": "POST /items JSON törzzsel: {\"name\":\"tej\"}"
